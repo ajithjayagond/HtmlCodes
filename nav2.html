@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar Demo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f4;
+        }
+        nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 30px;
+            margin-bottom: 20px;
+            border-radius: 4px;
+        }
+        .brandblock h2 {
+            margin: 0;
+            font-size: 24px;
+            cursor: pointer;
+        }
+        .menublock {
+            display: flex;
+            gap: 25px;
+        }
+        .menublock a {
+            text-decoration: none;
+            font-weight: 500;
+            transition: opacity 0.3s;
+        }
+        .search-container {
+            display: flex;
+            gap: 10px;
+        }
+
+        input[type="search"] {
+            padding: 8px 12px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            outline: none;
+            width: 180px;
+        }
+
+        button {
+            padding: 8px 18px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            background: transparent;
+            transition: 0.3s;
+        }
+        .nav-dark {
+            background-color:blue;
+            color: white;
+        }
+        .nav-dark a { color: white; }
+        .nav-dark button {
+            color: white;
+            border: 1px solid white;
+        }
+        .nav-dark button:hover { background: white; color: black;
+         }
+        .nav-blue {
+            background-color:powderblue;
+            color: white;
+        }
+        .nav-blue a { color: white; }
+        .nav-blue button {
+            color: white;
+            border: 1px solid white;
+        }
+        .nav-blue button:hover { background: white; color: #0d6efd; }
+        .nav-light {
+            background-color: #e3f2fd;
+            color: #333;
+        }
+        .nav-light a { color: #333; }
+        .nav-light button {
+            color: #0d6efd;
+            border: 1px solid #0d6efd;
+        }
+        .nav-light button:hover { background: #0d6efd; color: white; }
+
+    </style>
+</head>
+<body>
+
+    <nav class="nav-dark">
+        <div class="brandblock">
+            <h2>Brand</h2>
+        </div>
+        <div class="menublock">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Products</a>
+        </div>
+        <div class="search-container">
+            <input type="search" placeholder="Search">
+            <button>Search</button>
+        </div>
+    </nav>
+
+    <nav class="nav-blue">
+        <div class="brandblock">
+            <h2>Brand</h2>
+        </div>
+        <div class="menublock">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Products</a>
+        </div>
+        <div class="search-container">
+            <input type="search" placeholder="Search">
+            <button>Search</button>
+        </div>
+    </nav>
+
+    <nav class="nav-light">
+        <div class="brandblock">
+            <h2>Brand</h2>
+        </div>
+        <div class="menublock">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Products</a>
+        </div>
+        <div class="search-container">
+            <input type="search" placeholder="Search">
+            <button>Search</button>
+        </div>
+    </nav>
+
+</body>
+</html>
